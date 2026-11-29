@@ -1678,6 +1678,15 @@ def cmd_peer_review_ab(args: argparse.Namespace) -> int:
 
 
 def _write_peer_review_ab_report(repo_root: Path, run_dir: Path, results: list[dict[str, Any]]) -> Path:
+    # Reviewer archetypes/comments/recommendations are free-form LLM output that
+    # echoes the audited document — they must be escaped before landing in this
+    # HTML artifact (same discipline as html_summary.py); otherwise a document
+    # containing markup is echoed into executable HTML when the report is opened.
+    from html import escape
+
+    def _e(value: Any) -> str:
+        return escape(str(value), quote=True)
+
     html = [
         "<html><head><title>Peer Review A/B Comparison</title>",
         "<style>",
@@ -1689,21 +1698,25 @@ def _write_peer_review_ab_report(repo_root: Path, run_dir: Path, results: list[d
         "  .ACCEPT { color: green; }",
         "  .MAJOR_REVISION { color: red; }",
         "</style></head><body>",
-        f"<h1>Peer Review A/B Comparison: {run_dir.name}</h1>",
+        f"<h1>Peer Review A/B Comparison: {_e(run_dir.name)}</h1>",
         "<table><tr>"
     ]
     
     for res in results:
-        html.append(f"<th>{res['reviewer_archetype']}</th>")
+        html.append(f"<th>{_e(res['reviewer_archetype'])}</th>")
     html.append("</tr><tr>")
-    
+
     for res in results:
         html.append(f"<td>")
-        html.append(f"<div class='recommendation {res['recommendation']}'>Recommendation: {res['recommendation'].upper()}</div>")
-        html.append(f"<div>Score: {res['overall_score']}/10</div>")
+        recommendation = str(res['recommendation'])
+        html.append(
+            f"<div class='recommendation {_e(recommendation)}'>"
+            f"Recommendation: {_e(recommendation.upper())}</div>"
+        )
+        html.append(f"<div>Score: {_e(res['overall_score'])}/10</div>")
         html.append("<ul>")
         for c in res.get('comments', []):
-            html.append(f"<li><b>{c['type']}</b>: {c['text']}</li>")
+            html.append(f"<li><b>{_e(c['type'])}</b>: {_e(c['text'])}</li>")
         html.append("</ul></td>")
         
     html.append("</tr></table></body></html>")

@@ -103,5 +103,35 @@ default_development_mode:
             self.assertIn("Зализняк А. А.", (run_dir / "references-gost.md").read_text(encoding="utf-8"))
 
 
+class PeerReviewAbReportEscapingTests(unittest.TestCase):
+    """Regression (bughunt 29-11-2026): reviewer comments are free-form LLM
+    output echoing the audited document; they must be HTML-escaped in
+    peer-review-ab.html, never interpolated raw."""
+
+    def test_llm_output_is_escaped_in_ab_report(self) -> None:
+        from ruwritingstyles.cli import _write_peer_review_ab_report
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            run_dir = root / "runs" / "ab"
+            run_dir.mkdir(parents=True)
+            payload = {
+                "reviewer_archetype": "<script>arch()</script>",
+                "recommendation": 'MAJOR_REVISION"><img src=x onerror=alert(1)>',
+                "overall_score": 4,
+                "comments": [
+                    {"type": "<b>type</b>", "text": '<img src=x onerror=alert(document.cookie)>'},
+                ],
+            }
+            report_path = _write_peer_review_ab_report(root, run_dir, [payload])
+            html = report_path.read_text(encoding="utf-8")
+
+        self.assertNotIn("<img src=x", html)
+        self.assertNotIn("<script>", html)
+        self.assertIn("&lt;img src=x", html)
+        self.assertIn("&lt;script&gt;arch()&lt;/script&gt;", html)
+        self.assertIn("Recommendation: MAJOR_REVISION&quot;&gt;", html)
+
+
 if __name__ == "__main__":
     unittest.main()
