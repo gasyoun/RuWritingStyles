@@ -7,6 +7,14 @@ All notable changes to RuWritingStyles are documented here.
 ## [Unreleased]
 <!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
 
+- **2026-11-29 — nightly bughunt: HIGH XSS fixed in peer-review-ab report (PR #295) + findings report**
+  Read-only bug hunt (MG 26-09-2026 ruling): fixed HIGH-1 — `_write_peer_review_ab_report`
+  interpolated LLM reviewer output (archetype/recommendation/comment text) into
+  `peer-review-ab.html` unescaped; now `html.escape`d with a regression test.
+  MEDIUM/LOW findings (port-busy warning dead off-Windows, nkrya parity test
+  red in full-estate checkout, CHANGELOG dead pointer, eval-check swallowing)
+  reported in `BUGHUNT-FINDINGS-RuWritingStyles-29.11.2026.md`. Suite 445 passed.
+
 ## [2.29.13] - 2026-11-17
 
 - **2026-09-17 — H5010: same-judge order-paired position-bias probe on h073gov**
