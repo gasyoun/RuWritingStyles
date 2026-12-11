@@ -1,5 +1,3 @@
-_Created: 24-08-2026 · Last updated: 05-09-2026_
-
 # Галерея стилей — ссылки для Custom Style
 
 Каждый стиль — это `.md`-инструкция, которую можно использовать как
@@ -10,18 +8,25 @@ Claude содержимое файла в начале диалога и поп�
 > Прямой текст для копирования — кнопка **Raw** на странице файла на GitHub
 > (или `https://raw.githubusercontent.com/gasyoun/RuWritingStyles/main/<путь>`).
 
-Всего стилей: **48**. Регенерируется: `python tools/generate_style_gallery.py`.
+Всего стилей: **53**. Регенерируется: `python tools/generate_style_gallery.py`.
 
 ## Отдельные стили (по школам/кластерам)
 
 ### Индология (санскритология)
 
 - [Елизаренкова-веда](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/elizarenkova-veda-style.md) — `elizarenkova-veda`
+- [Гасунс — Telegram-анонсы](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/gasuns-telegram-announcements-style.md) — `gasuns_telegram_announcements`
 - [Панини-традиция](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/panini-traditional-style.md) — `panini-traditional`
 - [Самаса-пособие](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/samasa-manual-style.md) — `samasa-manual`
 - [Санскрит-ридер](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/sanskrit-reader-style.md) — `sanskrit-reader`
 - [Смирнов-Махабхарата](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/smirnov-mahabharata-style.md) — `smirnov-mahabharata`
 - [Топоров-этимология](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/toporov-etym-style.md) — `toporov-etym`
+
+### ISCLS (Sanskrit computational linguistics)
+
+- [ISCLS reviewer — theory-first (Amba school)](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/iscls-amba-style.md) — `iscls-amba`
+- [ISCLS reviewer — empirical quantitative (Hellwig school)](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/iscls-hellwig-style.md) — `iscls-hellwig`
+- [ISCLS reviewer — resource provenance (Satuluri school)](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/iscls-satuluri-style.md) — `iscls-satuluri`
 
 ### Историко-этимологическая школа
 
@@ -75,6 +80,7 @@ Claude содержимое файла в начале диалога и поп�
 Сводные паспорта школ — применяют метод школы, а не одного автора.
 
 - [Стиль: Индология (санскритология) — кластерный профиль](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/indology-style.md) — `indology`
+- [ISCLS school passport (EN) — how the Kulkarni-school paper reads](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/iscls-school-style.md) — `iscls`
 - [Базовый стиль: Диалектологически-Социолингвистическая Школа (ДСШ)](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/ling_dss-style.md) — `ling_dss`
 - [Базовый стиль: Историко-этимологическая школа (ИЭШ)](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/ling_iesh-style.md) — `ling_iesh`
 - [Базовый стиль: Когнитивно-Метафорическая Школа (КМШ)](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/ling_kmsh-style.md) — `ling_kmsh`
@@ -93,5 +99,3 @@ Claude содержимое файла в начале диалога и поп�
 - [Базовый стиль: Литературоведческий структурализм](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/lit_structural-style.md) — `lit_structural`
 - [Базовый стиль: Текстология](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/lit_textology-style.md) — `lit_textology`
 - [Стиль: Ленинградская востоковедная школа — кластерный профиль](https://github.com/gasyoun/RuWritingStyles/blob/main/ClaudeStyles/orient_leningrad-style.md) — `orient_leningrad`
-
-_Dr. Mārcis Gasūns_
