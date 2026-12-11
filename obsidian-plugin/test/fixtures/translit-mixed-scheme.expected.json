@@ -2,7 +2,7 @@
   "status": "completed",
   "findings": [
     {
-      "span_id": "p002",
+      "span_id": "p003",
       "type": "mixed_transliteration_scheme",
       "message": "В тексте смешаны схемы транслитерации: IAST (напр., «tatpuruṣa») и Harvard-Kyoto (напр., «tatpuruSa»). Приведите к одной схеме (для журналов — IAST).",
       "severity": "error",
@@ -10,8 +10,8 @@
     }
   ],
   "summary": {
-    "segments_checked": 3,
-    "iast_word_count": 3,
+    "segments_checked": 5,
+    "iast_word_count": 5,
     "hk_word_count": 2,
     "schemes_detected": [
       "harvard-kyoto",

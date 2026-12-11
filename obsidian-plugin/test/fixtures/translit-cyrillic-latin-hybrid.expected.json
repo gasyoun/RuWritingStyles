@@ -2,7 +2,7 @@
   "status": "completed",
   "findings": [
     {
-      "span_id": "p002",
+      "span_id": "p003",
       "type": "iast_in_cyrillic_word",
       "message": "Смешение кириллицы и латиницы внутри словоформы: «бхāшья».",
       "severity": "error",
@@ -10,8 +10,8 @@
     }
   ],
   "summary": {
-    "segments_checked": 3,
-    "iast_word_count": 1,
+    "segments_checked": 5,
+    "iast_word_count": 3,
     "hk_word_count": 0,
     "schemes_detected": [
       "iast"

@@ -2,7 +2,7 @@
   "status": "completed",
   "findings": [
     {
-      "span_id": "p002",
+      "span_id": "p003",
       "type": "missing_iast_on_first_mention",
       "message": "Первое упоминание термина «татпуруша» без IAST в скобках: ожидается «татпуруша (tatpuruṣa)».",
       "severity": "warning",
@@ -10,8 +10,8 @@
     }
   ],
   "summary": {
-    "segments_checked": 3,
-    "iast_word_count": 2,
+    "segments_checked": 5,
+    "iast_word_count": 4,
     "hk_word_count": 0,
     "schemes_detected": [
       "iast"

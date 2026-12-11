@@ -2,7 +2,7 @@
   "status": "completed",
   "findings": [
     {
-      "span_id": "p002",
+      "span_id": "p003",
       "type": "missing_iast_on_first_mention",
       "message": "Первое упоминание термина «сандхи» без IAST в скобках: ожидается «сандхи (sandhi)».",
       "severity": "warning",
@@ -10,10 +10,12 @@
     }
   ],
   "summary": {
-    "segments_checked": 3,
-    "iast_word_count": 0,
+    "segments_checked": 5,
+    "iast_word_count": 2,
     "hk_word_count": 0,
-    "schemes_detected": [],
+    "schemes_detected": [
+      "iast"
+    ],
     "finding_counts": {
       "mixed_transliteration_scheme": 0,
       "inconsistent_term_rendering": 0,

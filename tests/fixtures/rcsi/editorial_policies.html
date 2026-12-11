@@ -21,8 +21,8 @@
 
 		
 									
-					<meta property="og:image" content="https://journals.rcsi.science/public/journals/912/cover_issue_28030_en_US.jpg" />
-		
+									<meta property="og:image" content="https://journals.rcsi.science/public/journals/912/homepageImage_en_US.png" />
+					
 			
 			<meta property="og:image" content="https://journals.rcsi.science/public/site/pageHeaderLogoImage_en_US.png" />
 	
@@ -34,13 +34,13 @@
 	
 			<meta name="keywords" lang="en" xml:lang="en" content="theoretical linguistics, comparative, areal linguistics, linguistic typology, the Russian language, languages of the Russian Federation, language acquisition, history of linguistics, sociolinguistics, corpus linguistics, linguistic pragmatic" />
 	
-<meta name="generator" content="Scientific Journals Platform 2.4.9.3" />
+<meta name="generator" content="Scientific Journals Platform 2.4.9.7" />
 
 
 <link rel="stylesheet" href="https://journals.rcsi.science/lib/pkp/styles/pkp.css?v=1782476552" type="text/css" />
 <link rel="stylesheet" href="https://journals.rcsi.science/lib/pkp/styles/common.css?v=1786288042" type="text/css" />
 <link rel="stylesheet" href="https://journals.rcsi.science/styles/common.css?v=1782476553" type="text/css" />
-<link rel="stylesheet" href="https://journals.rcsi.science/styles/compiled.css?v=1786288042" type="text/css" />
+<link rel="stylesheet" href="https://journals.rcsi.science/styles/compiled.css?v=1791747098" type="text/css" />
 
 
 <link rel="stylesheet" href="https://journals.rcsi.science/styles/fontawesome/fontawesome.css?v=1782476553" type="text/css" />
@@ -77,12 +77,14 @@
 	<link rel="stylesheet" href="https://journals.rcsi.science/styles/sidebar.css?v=1782476553" type="text/css" />
 	<link rel="stylesheet" href="https://journals.rcsi.science/styles/rightSidebar.css?v=1782476553" type="text/css" />
 
-<link rel="stylesheet" href="https://journals.rcsi.science/styles/sitestyle.css?v=1786523677" type="text/css" />
+<link rel="stylesheet" href="https://journals.rcsi.science/styles/sitestyle.css?v=1795377306" type="text/css" />
 <link rel="stylesheet" href="https://journals.rcsi.science/styles/fonts.css?v=1782476553" type="text/css" />
 <link rel="stylesheet" href="https://journals.rcsi.science/styles/adaptive.css?v=1786288042" type="text/css" />
 <script type="text/javascript" src="https://journals.rcsi.science/lib/pkp/js/lib/jquery/plugins/validate/jquery.validate.js"></script>
 
-	<link rel="stylesheet" href="https://journals.rcsi.science/public/site/sitestyle.css?v=1785310982" type="text/css" />
+	<link rel="stylesheet" href="https://journals.rcsi.science/public/site/sitestyle.css?v=1793626093" type="text/css" />
+
+<link rel="stylesheet" href="https://journals.rcsi.science/styles/classic/ds-footer.css?v=1795377306" type="text/css" />
 
 <!-- Default global locale keys for JavaScript -->
 
@@ -231,11 +233,59 @@
 <noscript><div><img src="https://mc.yandex.ru/watch/95514278" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
 <!-- /Yandex.Metrika counter -->
 
+	<link rel="stylesheet" href="https://journals.rcsi.science/styles/designSwitcher.css?v=1795377306" type="text/css" />
+
 </head>
 
 <body id="pkp-about-editorialPolicies">
 <div id="container">
 
+
+<div class="design-switcher">
+	<div class="design-switcher__content">
+					<span class="design-switcher__message">We are introducing a new design.</span>
+			<a id="designSwitcherLink" class="design-switcher__link" href="#" data-design-new="true">
+				<span class="design-switcher__action">click to try it<svg class="design-switcher__arrow" aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg></span>
+			</a>
+			</div>
+</div>
+
+<script type="text/javascript">
+(function() {
+	var header = document.querySelector('.design-switcher-header');
+	if (header) {
+		var updateHeaderOffset = function() {
+			document.body.style.setProperty('--design-switcher-header-bottom', Math.ceil(header.getBoundingClientRect().bottom) + 'px');
+		};
+		updateHeaderOffset();
+		document.addEventListener('DOMContentLoaded', updateHeaderOffset);
+		window.addEventListener('resize', updateHeaderOffset);
+		window.addEventListener('scroll', updateHeaderOffset, {passive: true});
+		header.addEventListener('animationend', updateHeaderOffset);
+		if (typeof window.ResizeObserver === 'function') {
+			new window.ResizeObserver(updateHeaderOffset).observe(header);
+		}
+	}
+	var link = document.getElementById('designSwitcherLink');
+	if (!link) {
+		return;
+	}
+	link.addEventListener('click', function(event) {
+		event.preventDefault();
+		var designNew = link.getAttribute('data-design-new');
+		document.cookie = 'designNew=' + designNew + '; path=/';
+		var cookieWasSaved = document.cookie.split(';').some(function(cookie) {
+			return cookie.trim() === 'designNew=' + designNew;
+		});
+		if (cookieWasSaved) {
+			var url = new URL(window.location.href);
+			url.searchParams.delete('articleLocale');
+			window.history.replaceState(window.history.state, '', url.toString());
+			window.location.reload();
+		}
+	});
+})();
+</script>
 
 <div id="header">
 	<div id="headerWrap" class="headerWrap_en_US">
@@ -266,7 +316,7 @@
 												</div>
 		
 		<div id="siteLogo">
-							<a href="https://www.rcsi.science" target="_blank">				<img src="https://journals.rcsi.science/public/site/pageHeaderLogoImage_en_US.png" alt="Page Header" />
+							<a href="https://journals.rcsi.science/" target="_blank">				<img src="https://journals.rcsi.science/public/site/pageHeaderLogoImage_en_US.png" alt="Page Header" />
 				</a>					</div>
 
 		<div id="headerTitle" class="headerTitle_en_US">
@@ -310,10 +360,8 @@
 		<li class="navItem" id="navItem-content"><a href="#">Issues</a>
 			<ul class="dropdown">
 				<li id="navSubItem-journal-search"><a href="https://journals.rcsi.science/2306-5737/search">Search</a></li>
-				<li id="navSubItem-journal-current"><a href="https://journals.rcsi.science/2306-5737/issue/current">Current</a></li>
-								<li id="navSubItem-journal-retracted"><a href="https://journals.rcsi.science/2306-5737/issue/retracted">Retracted articles</a></li>
-				<li id="navSubItem-journal-archives"><a href="https://journals.rcsi.science/2306-5737/issue/archive">Archives</a></li>
-			</ul>
+				<li id="navSubItem-journal-current"><a href="https://journals.rcsi.science/2306-5737/issue/current">Current</a></li>												<li id="navSubItem-journal-archives"><a href="https://journals.rcsi.science/2306-5737/issue/archive">Archives</a></li>
+							</ul>
 		</li>
 
 		<li class="sep"></li>
@@ -360,7 +408,7 @@
 		class="field text"
 						name="username"
 		value=""
-		id="sidebar-username_6a944732a5123"
+		id="sidebar-username_6b0b6b82493eb"
 									/>
 
 	
@@ -384,7 +432,7 @@
 		class="field text"
 						name="password"
 		value=""
-		id="sidebar-password_6a944732a5202"
+		id="sidebar-password_6b0b6b82494cb"
 									/>
 
 	
@@ -437,7 +485,7 @@
 		class="field text"
 						name="simpleQuery"
 		value=""
-		id="simpleQuery_6a944732a5820"
+		id="simpleQuery_6b0b6b8249cbf"
 									/>
 
 	
@@ -488,56 +536,56 @@
 		<li><a href="https://journals.rcsi.science/2306-5737/search/authors">By Author</a></li>
 		<li><a href="https://journals.rcsi.science/2306-5737/search/titles">By Title</a></li>
 		<li id="linkBrowseBySections"><a href="https://journals.rcsi.science/2306-5737/browseSearch/sections">By Sections</a></li>
-					<li><a href="https://journals.rcsi.science/index">Other Journals</a></li>
+					<li><a href="https://journals.rcsi.science/index">Journal catalog</a></li>
 						</ul>
 	</div>
 <div class="block" id="sidebarKeywordCloud">
 	<span class="blockTitle">Keywords</span>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=Khwarshi%20language"><span style="font-size: 75%;">Khwarshi language</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=Ancient%20Greek"><span style="font-size: 111.36363636364%;">Ancient Greek</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=Les%20Pieds%20Nickel%C3%A9s"><span style="font-size: 75%;">Les Pieds Nickelés</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=English"><span style="font-size: 102.27272727273%;">English</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=Nakh-Daghestanian"><span style="font-size: 75%;">Nakh-Daghestanian</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=Finno-Ugric%20languages"><span style="font-size: 102.27272727273%;">Finno-Ugric languages</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=Nepali%20sign%20language"><span style="font-size: 75%;">Nepali sign language</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=New%20Testament"><span style="font-size: 120.45454545455%;">New Testament</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=Saudi%20dialects"><span style="font-size: 75%;">Saudi dialects</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=Russian"><span style="font-size: 129.54545454545%;">Russian</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=allusion"><span style="font-size: 75%;">allusion</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=Serbian%20language"><span style="font-size: 102.27272727273%;">Serbian language</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=areal%20typology"><span style="font-size: 75%;">areal typology</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=Turkic%20languages"><span style="font-size: 93.181818181818%;">Turkic languages</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=comic%20strip"><span style="font-size: 75%;">comic strip</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=Udmurt"><span style="font-size: 93.181818181818%;">Udmurt</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=language%20universals"><span style="font-size: 75%;">language universals</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=corpus%20linguistics"><span style="font-size: 102.27272727273%;">corpus linguistics</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=linguistic%20anthropology"><span style="font-size: 75%;">linguistic anthropology</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=etymology"><span style="font-size: 120.45454545455%;">etymology</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=metaphor"><span style="font-size: 75%;">metaphor</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=frame-based%20approach"><span style="font-size: 111.36363636364%;">frame-based approach</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=morphology"><span style="font-size: 75%;">morphology</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=grammaticalization"><span style="font-size: 111.36363636364%;">grammaticalization</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=natural%20sign"><span style="font-size: 75%;">natural sign</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=language%20contact"><span style="font-size: 93.181818181818%;">language contact</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=sign%20languages"><span style="font-size: 75%;">sign languages</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=language%20contacts"><span style="font-size: 111.36363636364%;">language contacts</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=situational-types%20model"><span style="font-size: 75%;">situational-types model</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=lexical%20semantics"><span style="font-size: 120.45454545455%;">lexical semantics</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=slang"><span style="font-size: 75%;">slang</span></a>
+		                                        		<a href="https://journals.rcsi.science/2306-5737/search?subject=lexical%20typology"><span style="font-size: 150%;">lexical typology</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=sociopsychological%20meanings"><span style="font-size: 75%;">sociopsychological meanings</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=parallel%20corpora"><span style="font-size: 129.54545454545%;">parallel corpora</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=speaker-design%20method"><span style="font-size: 75%;">speaker-design method</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=parallel%20corpus"><span style="font-size: 102.27272727273%;">parallel corpus</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=speaker-oriented%20modality"><span style="font-size: 75%;">speaker-oriented modality</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=semantics"><span style="font-size: 120.45454545455%;">semantics</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=stylistic%20variation"><span style="font-size: 75%;">stylistic variation</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=typology"><span style="font-size: 102.27272727273%;">typology</span></a>
 			
-				<a href="https://journals.rcsi.science/2306-5737/search?subject=time"><span style="font-size: 75%;">time</span></a>
+				<a href="https://journals.rcsi.science/2306-5737/search?subject=verbs%20of%20change"><span style="font-size: 138.63636363636%;">verbs of change</span></a>
 	</div><div class="block" id="currentIssue">
 	<span class="blockTitle">Current Issue</span>
-	<a href="https://journals.rcsi.science/2306-5737/issue/view/28030" title="Vol 21, No 1 (2025)"><img src="https://journals.rcsi.science/public/journals/912/cover_issue_28030_en_US.jpg" alt="Cover Page"/></a>	<h2 style="text-align: center"><a href="https://journals.rcsi.science/2306-5737/issue/view/28030">Vol 21, No 1 (2025)</a></h2>
+		<h2 style="text-align: center"><a href="https://journals.rcsi.science/2306-5737/issue/view/31758">Vol 22, No 1 (2026)</a></h2>
 </div>
 
 			</div>
@@ -558,30 +606,50 @@
 <h1>Editorial Policies</h1>
 
 <ul>
-        <li id="linkFocusScopeDesc"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#focusAndScope">Aims and Scope</a></li>                <li id="linkReviewPolicy"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#peerReviewProcess">Peer Review Process</a></li>                <li id="linkOpenAccessPolicy"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#openAccessPolicy">Open Access Policy</a></li>                                                        </ul>
+	<li id="linkFocusScopeDesc"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#focusAndScope">Aims and Scope</a></li>			<li id="linkEditorialPolicies"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#sectionPolicies">Sections</a></li>
+		<li id="linkReviewPolicy"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#peerReviewProcess">Peer Review Process</a></li>		<li id="linkOpenAccessPolicy"><a href="https://journals.rcsi.science/2306-5737/about/editorialPolicies#openAccessPolicy">Open Access Policy</a></li>								</ul>
 
 <div id="focusAndScope">
-<h2>Aims and Scope</h2>
-<p><p style="text-align: justify;">The key topics addressed include theoretical linguistics, comparative, areal linguistics and linguistic typology, the Russian language and other languages of the Russian Federation, as well as language acquisition, history of linguistics, sociolinguistics, corpus linguistics, linguistic pragmatics. The journal is aimed at specialists in the field of linguistics: researchers, postgraduate students, and students.</p></p>
+	<h2>Aims and Scope</h2>
 
-<div class="separator">&nbsp;</div>
+	<div><p style="text-align: justify;">The key topics addressed include theoretical linguistics, comparative, areal linguistics and linguistic typology, the Russian language and other languages of the Russian Federation, as well as language acquisition, history of linguistics, sociolinguistics, corpus linguistics, linguistic pragmatics. The journal is aimed at specialists in the field of linguistics: researchers, postgraduate students, and students.</p></div>
+
+	<div class="separator">&nbsp;</div>
 </div>
 
+<div id="sectionPolicies">
+	<h2>Sections</h2>
+
+													<h3><a href="https://journals.rcsi.science/2306-5737/browseSearch/sections/view?sectionId=14148">Semantic field ‘change’: Lexical typology</a></h3>
+						
+																																																																								<h3><a href="https://journals.rcsi.science/2306-5737/browseSearch/sections/view?sectionId=14149">Around the text</a></h3>
+						
+																																																																								<h3><a href="https://journals.rcsi.science/2306-5737/browseSearch/sections/view?sectionId=14150">Varia</a></h3>
+						
+																																																																								<h3><a href="https://journals.rcsi.science/2306-5737/browseSearch/sections/view?sectionId=14159">From the Proceedings of the Internet conference “Contemporary approaches to studying the Serbian language in synchrony and diachrony” (Moscow, May 17–18, 2021)</a></h3>
+						
+																																																																								<h3><a href="https://journals.rcsi.science/2306-5737/browseSearch/sections/view?sectionId=14161">Studies in the theory of grammar, issue 9. The parallel corpus as a grammar database and the New Testament as a parallel corpus</a></h3>
+						
+																																																															
+	<div class="separator">&nbsp;</div>
+</div>
 
 <div id="peerReviewProcess">
-<h2>Peer Review Process</h2>
-<p><p style="text-align: justify;">Every manuscript submitted to the journal is sent to one or several reviewers appointed by the Editorial Board. When choosing reviewers, the conflict of interests is avoided (reviewers should not be affiliated with the same institution as the author or have published papers in collaboration with the author during the last five years). Each author receives at least one review (or a substantiated refusal).&nbsp;</p></p>
+	<h2>Peer Review Process</h2>
 
-<div class="separator">&nbsp;</div>
+	<div><p style="text-align: justify;">Every manuscript submitted to the journal is sent to one or several reviewers appointed by the Editorial Board. When choosing reviewers, the conflict of interests is avoided (reviewers should not be affiliated with the same institution as the author or have published papers in collaboration with the author during the last five years). Each author receives at least one review (or a substantiated refusal).&nbsp;</p></div>
+
+	<div class="separator">&nbsp;</div>
 </div>
 
 
  
 <div id="openAccessPolicy">
-<h2>Open Access Policy</h2>
-<p><p style="text-align: justify;">The journal's website provides open access to the full-text version of articles immediately after the publication of the new issue. Access is open to all users, articles are available for downloading in PDF format. At the request of the authors, a paper author's copy is provided.</p></p>
+	<h2>Open Access Policy</h2>
 
-<div class="separator">&nbsp;</div>
+	<div><p style="text-align: justify;">The journal's website provides open access to the full-text version of articles immediately after the publication of the new issue. Access is open to all users, articles are available for downloading in PDF format. At the request of the authors, a paper author's copy is provided.</p></div>
+
+	<div class="separator">&nbsp;</div>
 </div>
 
 
@@ -589,7 +657,8 @@
 
 
 
-        
+
+	
 
 
 
@@ -605,31 +674,26 @@
 </div><!-- container -->
 
 <footer>
-			<div class="separator">&nbsp;</div>
-<div class="underFooter">
-<div class="central">
+			<div class="ds-footer">
+<div class="ds-footer__container">
+<div class="ds-footer__content">
+<div class="ds-footer__brand"><a class="ds-footer__logo" href="https://journals.rcsi.science/"><img src="/templates/images/icons/logo-footer-eng.png"></a>
+<div class="ds-footer__support">
+<div class="ds-footer__block">
+<p class="ds-body ds-footer__title">PLATFORM POWERED BY</p>
+<a href="https://rcsi.science/" target="_blank" rel="noopener"> <img src="/templates/images/icons/logo-c-eng.png"> </a>
 <div>
-<p align="left"><strong>JOURNALS</strong></p>
-<p align="left"><a href="https://journals.rcsi.science/" target="_blank" rel="noopener noreferrer">Journals list</a></p>
-<p align="left"><a href="https://journals.rcsi.science/index/search/search">Search articles</a></p>
+<p class="ds-body ds-footer__title">Address</p>
+<span class="ds-body">Leninsky Prospekt 32a, Moscow, 119334</span></div>
 </div>
-<div>
-<p align="left"><strong>LEGAL INFORMATION</strong></p>
-<p align="left"><a href="https://journals.rcsi.science/index/legal/privacyPolicy">Privacy Policy</a></p>
-<p align="left"><a href="https://journals.rcsi.science/index/legal/termsOfUse">User agreement</a></p>
-<p align="left">&nbsp;</p>
+<div class="ds-footer__support-block">
+<p class="ds-body ds-footer__support-title">Having trouble using the platform? Get in touch with us!</p>
+<a class="ds-support-link" href="mailto:journals_support@rcsi.science"><img src="/templates/images/icons/support-icon.svg">Contact support</a></div>
 </div>
-<div>
-<p align="left"><strong>RCSI CONTATCS</strong></p>
-<p>phone: +7 (499) 941-01-15</p>
-<p>address: Leninsky Prospekt 32a<br>Moscow, 119334</p>
-<p>E-mail: <a href="mailto:info@rcsi.science" target="_blank" rel="noopener noreferrer">info@rcsi.science</a></p>
-<p align="left"><strong>Technical support</strong></p>
-<p>E-mail: <a href="mailto:journals_support@rcsi.science">journals_support@rcsi.science</a>&nbsp;</p>
 </div>
-<div>
-<p align="left"><strong>PLATFORM POWERED BY</strong></p>
-<p align="left"><a href="https://rcsi.science/" target="_blank" rel="noopener">RUSSIAN CENTRE <br>FOR SCIENTIFIC INFORMATION</a></p>
+<div class="ds-footer__info">
+<p class="ds-footer__info-title">LEGAL INFORMATION</p>
+<nav class="ds-footer__links"><a href="/index/legal/personalData"> Consent to the processing of personal data </a> <a href="/index/legal/personalData#yandex"> Consent to the processing of personal data using the Yandex.Metrica service </a> <a href="/index/legal/privacyPolicy">Privacy Policy</a> <a href="/index/legal/privacyPolicy#rcsi">Privacy Policy of RUSSIAN CENTRE FOR SCIENTIFIC INFORMATION</a> <a href="/index/legal/termsOfUse">User agreement</a></nav></div>
 </div>
 </div>
 </div>

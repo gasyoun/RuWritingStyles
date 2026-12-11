@@ -2,14 +2,14 @@
   "status": "completed",
   "findings": [
     {
-      "span_id": "p002",
+      "span_id": "p003",
       "type": "missing_iast_on_first_mention",
       "message": "Первое упоминание термина «сутра» без IAST в скобках: ожидается «сутра (sūtra)».",
       "severity": "warning",
       "term": "сутра"
     },
     {
-      "span_id": "p004",
+      "span_id": "p005",
       "type": "inconsistent_term_rendering",
       "message": "Термин передается то кириллицей («бхашья»), то латиницей («bhāṣya») без системы; выберите основную форму, вторую давайте в скобках при первом упоминании.",
       "severity": "warning",
@@ -17,8 +17,8 @@
     }
   ],
   "summary": {
-    "segments_checked": 5,
-    "iast_word_count": 3,
+    "segments_checked": 7,
+    "iast_word_count": 5,
     "hk_word_count": 0,
     "schemes_detected": [
       "iast"
