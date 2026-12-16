@@ -1497,14 +1497,13 @@ def cmd_repl(args: argparse.Namespace) -> int:
     provider = _provider_for_args(repo_root, args)
     manifest = load_manifest(repo_root)
     
-    run_council_repl(
+    return run_council_repl(
         repo_root=repo_root,
         run_dir=run_dir,
         manifest=manifest,
         provider=provider,
         model=args.model,
     )
-    return 0
 
 
 def cmd_migrate_corpus(args: argparse.Namespace) -> int:
