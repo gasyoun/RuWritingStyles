@@ -1,0 +1,1 @@
+- **Critical npm alerts closed (27-12-2026, Opus 5.6 `claude-opus-5-6`).** In `web/`, `vite` goes to 8.4.6 and `cross-spawn` to 7.1.2, both inside the declared ranges; only the lock file changes.

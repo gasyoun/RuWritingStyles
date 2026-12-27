@@ -1,15 +1,15 @@
 # Roadmap — RuWritingStyles interconnection, 2026-08
 
-_Created: 26-08-2026 · Last updated: 26-08-2026_
+_Created: 26-08-2026 · Last updated: 16-12-2026_
 
 Index: [PLAN_RUWRITINGSTYLES_INTERCONNECTION_2026-08.md](https://github.com/gasyoun/RuWritingStyles/blob/main/docs/PLAN_RUWRITINGSTYLES_INTERCONNECTION_2026-08.md).
 Programme roadmap: [ROADMAP_SPINE_INTERCONNECTION_2026H2.md](https://github.com/gasyoun/Uprava/blob/main/docs/ROADMAP_SPINE_INTERCONNECTION_2026H2.md).
 
-**Every box is unstarted.** A ticked box before a human launches the handoff is a defect.
+> **Truth-pass 16-12-2026.** Local findings landed. Reuse the existing shared family row rather than creating another one. Evidence: [#187](https://github.com/gasyoun/RuWritingStyles/pull/187).
 
 ## Wave 1 — RuWritingStyles's wiring change
 
-- [ ] [H3569 (Opus 5)](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H3569-Opus_RuWritingStyles_interconnect-ruwriting-sovet-pipeline-family_26.08.26.md) · medium
+- [x] H3569 · medium · [delivery #187](https://github.com/gasyoun/RuWritingStyles/pull/187)
 
 ## Order and prerequisites
 

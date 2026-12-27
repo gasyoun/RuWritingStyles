@@ -17,13 +17,13 @@ def run_council_repl(
     manifest: Manifest,
     provider: BaseProvider,
     model: str | None,
-):
+) -> int:
     """Run an interactive REPL with the Council."""
     
     council_path = run_dir / "council.json"
     if not council_path.exists():
         print(f"error: council.json not found in {run_dir}. Run `rws council` first.")
-        return
+        return 1
 
     # Load context
     reviews_dir = run_dir / "reviews"
@@ -89,3 +89,4 @@ def run_council_repl(
             break
 
     print("\nREPL session ended.")
+    return 0
